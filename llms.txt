@@ -1,0 +1,60 @@
+# Etmar
+
+> Etmar is the iOS app for sailors: voyage journal with GPS track, racing from pre-start to analysis, trim diary, workshop and instruments from the onboard network.
+
+Etmar records your voyage, counts down the start, remembers your trim and shows after the race where the time went. Built for one hand, wet fingers and a two-second glance. Offline on board, with or without an onboard network.
+
+## Availability
+
+Etmar is not in the App Store at the moment; it is coming soon, for iPhone and iPad. To be told when it is available, write to support@etmar.app. (Status: December 2026.) The app and this website are in English and German.
+
+## What Etmar is not
+
+- Etmar is not navigation equipment: no map under way, no bearing to a place, no water depths. For navigation, use official nautical charts and a chartplotter. The voyage journal does not replace a ship’s log required by law.
+- Etmar reads NMEA 2000 and NMEA 0183 over a Wi-Fi gateway. It is not certified by the NMEA.
+
+## Free and Pro
+
+- Free: Recording, managing and the facts: voyage journal and recording, pre-start with start line, instruments from the iPhone and the onboard network, trim diary, Workshop, planning on shore, export and reports. Free records everything the boat and the onboard network deliver.
+- Pro: The analysis afterwards: manoeuvre cost, extra distance, start summary, form trend, season comparison, sailed polar. Plus your own instrument pages and the sailing compass. €24.99 a year with a 14-day trial or €4.99 a month (prices in Germany).
+- Demo mode in the app simulates an onboard network and unlocks Pro. That lets you try everything before you buy or connect anything.
+
+## With and without an onboard network
+
+One NMEA gateway on the boat’s Wi-Fi is enough, and Etmar shows wind and speed through water, stores the wind with every track point and even casts off by itself. Without an onboard network nothing stays empty: course and speed come from GPS, air pressure from the iPhone, wind after the voyage from the nearest station or the model.
+
+## Features
+
+Every feature with its tier and data source. “Onboard network” means an NMEA gateway on the boat’s Wi-Fi. Everything else runs on the iPhone alone.
+
+- [Automation](https://etmar.app/features.html#automatik): Departure, recording and mooring by themselves.
+- [Onboard network (NMEA)](https://etmar.app/features.html#bordnetz): NMEA 2000 and 0183 over the boat’s Wi-Fi.
+- [Voyage journal and voyage](https://etmar.app/features.html#logbuch): Entries, stages, reports, export.
+- [Map and wind, before and after the voyage](https://etmar.app/features.html#karte): Planning and looking back, wind now, harbours.
+- [Racing](https://etmar.app/features.html#regatta): Countdown, start line, course, facts.
+- [Analysis afterwards](https://etmar.app/features.html#auswertung): What it cost, and why.
+- [Training](https://etmar.app/features.html#training): Measured runs, manoeuvre series, collect data.
+- [Boat, trim and Workshop](https://etmar.app/features.html#boot): Trim diary, sails, polar, Workshop.
+- [System and data](https://etmar.app/features.html#system): Demo mode, data, night mode.
+
+## Pages
+
+- [Home](https://etmar.app/): Overview, search and table of contents.
+- [Features](https://etmar.app/features.html): All features of Etmar by area: what they do, whether they are Free or Pro, and which data they need.
+- [Onboard network (NMEA)](https://etmar.app/nmea.html): How to connect Etmar to the onboard network: what you need, setup in three steps, what the app does with it and what helps when nothing arrives.
+- [Handbook](https://etmar.app/beta.html): Every area step by step, with screenshots.
+- [Privacy Policy](https://etmar.app/privacy.html)
+- [Terms of Use](https://etmar.app/terms.html)
+- [Legal notice (Impressum)](https://etmar.app/impressum.html)
+
+## Deutsch
+
+- [Start](https://etmar.app/index-de.html)
+- [Funktionen](https://etmar.app/features-de.html)
+- [Bordnetz (NMEA)](https://etmar.app/nmea-de.html)
+- [Handbuch](https://etmar.app/beta-de.html)
+
+## Contact
+
+- support@etmar.app
+- [Instagram](https://www.instagram.com/etmar.app/)
