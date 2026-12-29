@@ -16,7 +16,7 @@ Etmar is not in the App Store at the moment; it is coming soon, for iPhone and i
 ## Free and Pro
 
 - Free: Recording, managing and the facts: voyage journal and recording, pre-start with start line, instruments from the iPhone and the onboard network, trim diary, Workshop, planning on shore, export and reports. Free records everything the boat and the onboard network deliver.
-- Pro: The analysis afterwards: manoeuvre cost, extra distance, start summary, form trend, season comparison, sailed polar. Plus your own instrument pages and the sailing compass. €24.99 a year with a 14-day trial or €4.99 a month (prices in Germany).
+- Pro: The analysis afterwards: manoeuvre cost, extra distance, start summary, form trend, season comparison, sailed polar. Plus your own instrument pages and the sailing compass. €29.99 a year with a 14-day trial or €5.99 a month (prices in Germany).
 - Demo mode in the app simulates an onboard network and unlocks Pro. That lets you try everything before you buy or connect anything.
 
 ## With and without an onboard network
